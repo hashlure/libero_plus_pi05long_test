@@ -1,0 +1,21 @@
+# Use a dedicated Python 3.11 environment with a matching CUDA build of PyTorch.
+rlinf-liberoplus==0.1.5
+robosuite==1.4.1
+mujoco==3.3.2
+gym==0.26.2
+bddl==1.0.1
+numpy==1.26.4
+numba==0.61.2
+scipy==1.14.1
+scikit-image==0.24.0
+opencv-python==4.11.0.86
+Wand==0.6.13
+pillow==11.3.0
+huggingface-hub==0.36.2
+einops==0.8.1
+safetensors==0.8.0
+sentencepiece==0.2.1
+ray==2.49.2
+protobuf==6.33.5
+omegaconf==2.3.0
+psutil==7.0.0
